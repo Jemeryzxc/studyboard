@@ -1,0 +1,30 @@
+ studyboard/.gitignore => .gitignore                |   0
+ AGENTS.md                                          |   9 [32m+[m
+ studyboard/CLAUDE.md => CLAUDE.md                  |   0
+ studyboard/README.md => README.md                  |   0
+ {studyboard/app => app}/globals.css                |   0
+ app/groups/[id]/page.tsx                           |  32 [32m+[m
+ app/groups/layout.tsx                              |  15 [32m+[m
+ app/groups/page.tsx                                |  17 [32m+[m
+ {studyboard/app => app}/layout.tsx                 |  16 [32m+[m[31m-[m
+ app/page.tsx                                       |  17 [32m+[m
+ components/Buttons.tsx                             |  19 [32m+[m
+ components/GroupCard.tsx                           |  18 [32m+[m
+ components/Navbar.tsx                              |  38 [32m+[m
+ components/TaskItem.tsx                            |  23 [32m+[m
+ studyboard/eslint.config.mjs => eslint.config.mjs  |   0
+ lib/data.ts                                        |  57 [32m++[m
+ studyboard/next.config.ts => next.config.ts        |   0
+ studyboard/package-lock.json => package-lock.json  | 787 [32m+++++++++++++[m[31m--------[m
+ studyboard/package.json => package.json            |   8 [32m+[m[31m-[m
+ .../postcss.config.mjs => postcss.config.mjs       |   0
+ {studyboard/public => public}/file.svg             |   0
+ {studyboard/public => public}/globe.svg            |   0
+ {studyboard/public => public}/next.svg             |   0
+ {studyboard/public => public}/vercel.svg           |   0
+ {studyboard/public => public}/window.svg           |   0
+ studyboard/AGENTS.md                               |   5 [31m-[m
+ studyboard/app/favicon.ico                         | Bin [31m25931[m -> [32m0[m bytes
+ studyboard/app/page.tsx                            |  10 [31m-[m
+ studyboard/tsconfig.json => tsconfig.json          |   1 [32m+[m
+ 29 files changed, 747 insertions(+), 325 deletions(-)
